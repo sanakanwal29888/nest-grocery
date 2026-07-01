@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nest Mart & Grocery - Shop fresh vegetables and organic items with big discounts. Save up to 50% on your first order.">
+    <title>Nest Mart & Grocery - Fresh Vegetables & Daily Needs</title>
+    
+    <!-- Google Fonts: Quicksand for headings, Lato for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Quicksand:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <!-- Middle Header: Logo, Search, Location, Actions -->
+        <div class="header-middle">
+            <div class="container">
+                <!-- Logo -->
+                <a href="#" class="logo" id="header-logo">
+                    <svg width="42" height="42" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Basket Base -->
+                        <path d="M30 65C30 85 43.43 98 60 98C76.57 98 90 85 90 65H30Z" fill="#3BB77E" opacity="0.95"/>
+                        <path d="M22 65H98" stroke="#253D4E" stroke-width="6" stroke-linecap="round"/>
+                        <path d="M35 65L45 92" stroke="#253D4E" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M85 65L75 92" stroke="#253D4E" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M60 65V98" stroke="#253D4E" stroke-width="4" stroke-linecap="round"/>
+                        <!-- Fruits -->
+                        <circle cx="48" cy="46" r="16" fill="#FDC040"/>
+                        <circle cx="72" cy="46" r="16" fill="#FDC040"/>
+                        <circle cx="60" cy="35" r="16" fill="#FF8A00"/>
+                        <!-- Small Green Leaf Accent -->
+                        <path d="M88 28C88 28 78 33 78 43C78 53 88 53 88 53C88 53 98 53 98 43C98 33 88 28 88 28Z" fill="#29A56C"/>
+                    </svg>
+                    <div class="logo-text">
+                        <h1>Nest</h1>
+                        <span>Mart & Grocery</span>
+                    </div>
+                </a>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <select class="search-select" id="category-select">
+                        <option>All Categories</option>
+                        <option>Milks and Dairies</option>
+                        <option>Wines & Drinks</option>
+                        <option>Fresh Seafood</option>
+                        <option>Vegetables</option>
+                        <option>Fruits</option>
+                        <option>Bread and Juice</option>
+                    </select>
+                    <div class="search-input-wrapper">
+                        <input type="text" class="search-input" id="search-input" placeholder="Search for items...">
+                    </div>
+                    <button class="search-btn" id="search-submit-btn" aria-label="Submit Search">
+                        <i data-lucide="search"></i>
+                    </button>
+                </div>
+
+                <!-- Location Selector -->
+                <div class="location-picker" id="location-selector">
+                    <i data-lucide="map-pin" size="18"></i>
+                    <span>Your Location</span>
+                    <i data-lucide="chevron-down" size="14"></i>
+                </div>
+
+                <!-- Action Links -->
+                <div class="header-actions">
+                    <div class="action-item" id="action-compare">
+                        <div class="action-icon-wrapper">
+                            <i data-lucide="refresh-cw" size="24"></i>
+                            <span class="action-badge">3</span>
+                        </div>
+                        <span>Compare</span>
+                    </div>
+                    <div class="action-item" id="action-wishlist">
+                        <div class="action-icon-wrapper">
+                            <i data-lucide="heart" size="24"></i>
+                            <span class="action-badge">6</span>
+                        </div>
+                        <span>Wishlist</span>
+                    </div>
+                    <div class="action-item" id="action-cart">
+                        <div class="action-icon-wrapper">
+                            <i data-lucide="shopping-cart" size="24"></i>
+                            <span class="action-badge">2</span>
+                        </div>
+                        <span>Cart</span>
+                    </div>
+                    <div class="action-item" id="action-account">
+                        <div class="action-icon-wrapper">
+                            <i data-lucide="user" size="24"></i>
+                        </div>
+                        <span>Account</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Header: Navigation -->
+        <div class="header-bottom">
+            <div class="container">
+                <div class="nav-left">
+                    <!-- Browse Categories Button -->
+                    <button class="categories-btn" id="categories-toggle-btn">
+                        <i data-lucide="layout-grid" size="18"></i>
+                        <span>Browse All Categories</span>
+                        <i data-lucide="chevron-down" size="14"></i>
+                    </button>
+
+                    <!-- Nav Menu -->
+                    <nav>
+                        <ul class="nav-menu">
+                            <li>
+                                <a href="#" class="nav-link deals-link" id="nav-deals">
+                                    <i data-lucide="zap" size="16"></i>
+                                    Deals
+                                </a>
+                            </li>
+                            <li><a href="#" class="nav-link active" id="nav-home">Home <i data-lucide="chevron-down" size="12"></i></a></li>
+                            <li><a href="#" class="nav-link" id="nav-about">About</a></li>
+                            <li><a href="#" class="nav-link" id="nav-shop">Shop <i data-lucide="chevron-down" size="12"></i></a></li>
+                            <li><a href="#" class="nav-link" id="nav-vendors">Vendors <i data-lucide="chevron-down" size="12"></i></a></li>
+                            <li><a href="#" class="nav-link" id="nav-mega">Mega menu <i data-lucide="chevron-down" size="12"></i></a></li>
+                            <li><a href="#" class="nav-link" id="nav-blog">Blog <i data-lucide="chevron-down" size="12"></i></a></li>
+                            <li><a href="#" class="nav-link" id="nav-pages">Pages <i data-lucide="chevron-down" size="12"></i></a></li>
+                            <li><a href="#" class="nav-link" id="nav-contact">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Hotline Support -->
+                <div class="hotline-container" id="support-hotline">
+                    <div class="hotline-icon">
+                        <i data-lucide="headphones" size="36"></i>
+                    </div>
+                    <div class="hotline-info">
+                        <span class="hotline-number">1900 - 888</span>
+                        <span class="hotline-subtext">24/7 Support Center</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-card">
+                    <!-- Background Patterns -->
+                    <div class="hero-card-pattern"></div>
+                    
+                    <!-- Text & Subscription Content -->
+                    <div class="hero-content">
+                        <h2 class="hero-title">Fresh Vegetables<br>Big discount</h2>
+                        <p class="hero-subtitle">Save up to 50% off on your first order</p>
+                        
+                        <form class="newsletter-form" action="#" method="POST" id="newsletter-form">
+                            <span class="input-icon">
+                                <i data-lucide="send" size="18"></i>
+                            </span>
+                            <input type="email" class="newsletter-input" id="email-address-input" placeholder="Your email address" required>
+                            <button type="submit" class="subscribe-btn" id="subscribe-submit-btn">Subscribe</button>
+                        </form>
+                    </div>
+
+                    <!-- Right Side Floating Vegetable Graphic -->
+                    <div class="hero-image-container">
+                        <img class="hero-img" src="assets/hero-corn.jpg" alt="Fresh Corn and Vegetables">
+                    </div>
+
+                    <!-- Slider Controls -->
+                    <button class="slider-arrow arrow-prev" aria-label="Previous Slide">
+                        <i data-lucide="chevron-left" size="20"></i>
+                    </button>
+                    <button class="slider-arrow arrow-next" aria-label="Next Slide">
+                        <i data-lucide="chevron-right" size="20"></i>
+                    </button>
+
+                    <!-- Dot Indicators -->
+                    <div class="slider-dots">
+                        <span class="dot"></span>
+                        <span class="dot active"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lucide Icons CDN Script and Initialization -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        // Initialize Lucide Icons SVG rendering
+        lucide.createIcons();
+
+        // Simple interactive demo logic
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const emailInput = document.getElementById('email-address-input');
+            alert(`Thank you for subscribing with: ${emailInput.value}!`);
+            emailInput.value = '';
+        });
+    </script>
+</body>
+</html>
