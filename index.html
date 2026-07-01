@@ -162,12 +162,12 @@
                         <h2 class="hero-title">Fresh Vegetables<br>Big discount</h2>
                         <p class="hero-subtitle">Save up to 50% off on your first order</p>
                         
-                        <form class="newsletter-form" action="#" method="POST" id="newsletter-form">
+                        <form class="newsletter-form" action="#" method="POST">
                             <span class="input-icon">
                                 <i data-lucide="send" size="18"></i>
                             </span>
-                            <input type="email" class="newsletter-input" id="email-address-input" placeholder="Your email address" required>
-                            <button type="submit" class="subscribe-btn" id="subscribe-submit-btn">Subscribe</button>
+                            <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                            <button type="submit" class="subscribe-btn">Subscribe</button>
                         </form>
                     </div>
 
@@ -192,21 +192,883 @@
                 </div>
             </div>
         </section>
+
+        <!-- Featured Categories Slider Section -->
+        <section class="categories-section container">
+            <div class="section-title-wrapper">
+                <h2>Featured Categories</h2>
+                <div class="slider-arrows">
+                    <button class="arrow-btn" aria-label="Previous Category"><i data-lucide="arrow-left" size="16"></i></button>
+                    <button class="arrow-btn" aria-label="Next Category"><i data-lucide="arrow-right" size="16"></i></button>
+                </div>
+            </div>
+            
+            <div class="categories-grid">
+                <!-- Category Cards with Pastel Backgrounds -->
+                <div class="category-card cat-bg-1">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="cup-soda" size="40"></i>
+                    </div>
+                    <h3>Cake & Milk</h3>
+                    <p>26 items</p>
+                </div>
+                <div class="category-card cat-bg-2">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="cherry" size="40"></i>
+                    </div>
+                    <h3>Kiwi Fruit</h3>
+                    <p>18 items</p>
+                </div>
+                <div class="category-card cat-bg-3">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="apple" size="40"></i>
+                    </div>
+                    <h3>Red Apple</h3>
+                    <p>30 items</p>
+                </div>
+                <div class="category-card cat-bg-4">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="citrus" size="40"></i>
+                    </div>
+                    <h3>Peach</h3>
+                    <p>14 items</p>
+                </div>
+                <div class="category-card cat-bg-5">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="leaf" size="40"></i>
+                    </div>
+                    <h3>Organic Kiwi</h3>
+                    <p>22 items</p>
+                </div>
+                <div class="category-card cat-bg-6">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="grape" size="40"></i>
+                    </div>
+                    <h3>Vegetables</h3>
+                    <p>34 items</p>
+                </div>
+                <div class="category-card cat-bg-7">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="candy" size="40"></i>
+                    </div>
+                    <h3>Strawberry</h3>
+                    <p>12 items</p>
+                </div>
+                <div class="category-card cat-bg-8">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="salad" size="40"></i>
+                    </div>
+                    <h3>Black Plum</h3>
+                    <p>25 items</p>
+                </div>
+                <div class="category-card cat-bg-9">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="carrot" size="40"></i>
+                    </div>
+                    <h3>Custard Apple</h3>
+                    <p>16 items</p>
+                </div>
+                <div class="category-card cat-bg-10">
+                    <div class="category-icon-wrapper">
+                        <i data-lucide="coffee" size="40"></i>
+                    </div>
+                    <h3>Coffee & Tea</h3>
+                    <p>19 items</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Banners Section -->
+        <section class="promos-section container">
+            <div class="promos-grid">
+                <!-- Promo 1 -->
+                <div class="promo-card promo-bg-1">
+                    <div class="promo-content">
+                        <h3>Everyday Fresh &<br>Clean with Our<br>Products</h3>
+                        <a href="#" class="promo-btn">Shop Now <i data-lucide="arrow-right" size="14"></i></a>
+                    </div>
+                    <img src="assets/promo-onion.jpg" alt="Fresh onions" class="promo-img">
+                </div>
+                <!-- Promo 2 -->
+                <div class="promo-card promo-bg-2">
+                    <div class="promo-content">
+                        <h3>Make your Breakfast<br>Healthy and Easy</h3>
+                        <a href="#" class="promo-btn">Shop Now <i data-lucide="arrow-right" size="14"></i></a>
+                    </div>
+                    <img src="assets/promo-milk.jpg" alt="Breakfast items" class="promo-img">
+                </div>
+                <!-- Promo 3 -->
+                <div class="promo-card promo-bg-3">
+                    <div class="promo-content">
+                        <h3>The best Organic<br>Products Online</h3>
+                        <a href="#" class="promo-btn">Shop Now <i data-lucide="arrow-right" size="14"></i></a>
+                    </div>
+                    <img src="assets/promo-basket.jpg" alt="Vegetables Basket" class="promo-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Products Section -->
+        <section class="products-section container">
+            <div class="section-title-wrapper flex-wrap">
+                <h2>Popular Products</h2>
+                <ul class="section-tabs">
+                    <li><a href="#" class="active">All</a></li>
+                    <li><a href="#">Milks & Dairies</a></li>
+                    <li><a href="#">Coffees & Teas</a></li>
+                    <li><a href="#">Pet Foods</a></li>
+                    <li><a href="#">Meats</a></li>
+                    <li><a href="#">Vegetables</a></li>
+                    <li><a href="#">Fruits</a></li>
+                </ul>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <span class="badge badge-hot">Hot</span>
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Snack</span>
+                    <h3 class="product-title"><a href="#">Seeds of Change Organic Quinoa, Brown & Red Rice</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★☆</div>
+                        <span>(4.0)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Nest</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$28.85</span>
+                            <span class="price-old">$32.80</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <span class="badge badge-sale">Sale</span>
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Hodo Foods</span>
+                    <h3 class="product-title"><a href="#">All Natural Italian-Style Chicken Breast Meat</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★★</div>
+                        <span>(5.0)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Hodo</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$52.85</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <span class="badge badge-new">New</span>
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Meats</span>
+                    <h3 class="product-title"><a href="#">Angus Beef Chuck Roast Bone-In Custom Cut</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★☆</div>
+                        <span>(4.2)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Nest</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$28.85</span>
+                            <span class="price-old">$32.80</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Snacks</span>
+                    <h3 class="product-title"><a href="#">Foster Farms Take Out Crispy Wings Classic</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★☆</div>
+                        <span>(4.0)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Foster</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$19.85</span>
+                            <span class="price-old">$22.00</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 -->
+                <div class="product-card">
+                    <span class="badge badge-sale">Sale</span>
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Dairies</span>
+                    <h3 class="product-title"><a href="#">Blueberry Jam Jelly Preserves Organic</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★★</div>
+                        <span>(5.0)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Nest</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$24.85</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Dairies</span>
+                    <h3 class="product-title"><a href="#">Chobani Greek Yogurt Strawberry Fruit Bottom</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★☆</div>
+                        <span>(4.5)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Chobani</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$12.50</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 7 -->
+                <div class="product-card">
+                    <span class="badge badge-hot">Hot</span>
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Seafood</span>
+                    <h3 class="product-title"><a href="#">Gorton's Fish Sticks Breaded Minced Fish</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★☆</div>
+                        <span>(4.0)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Gorton</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$23.85</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 8 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Honey</span>
+                    <h3 class="product-title"><a href="#">Organic Honey Bear Squeeze Bottle 12oz</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★★</div>
+                        <span>(5.0)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Nest</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$18.90</span>
+                            <span class="price-old">$20.00</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 9 -->
+                <div class="product-card">
+                    <span class="badge badge-new">New</span>
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Nuts</span>
+                    <h3 class="product-title"><a href="#">Deluxe Mixed Nuts Roasted and Salted</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★☆</div>
+                        <span>(4.1)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Nest</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$29.99</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 10 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-sample.jpg" alt="Product" class="product-img">
+                    </div>
+                    <span class="product-cat">Sauces</span>
+                    <h3 class="product-title"><a href="#">Heinz Tomato Ketchup Classic Squeeze Bottle</a></h3>
+                    <div class="product-rating">
+                        <div class="rating-stars">★★★★★</div>
+                        <span>(4.8)</span>
+                    </div>
+                    <div class="product-vendor">By <span class="vendor-name">Heinz</span></div>
+                    <div class="product-card-bottom">
+                        <div class="price-wrapper">
+                            <span class="price-current">$8.50</span>
+                            <span class="price-old">$10.20</span>
+                        </div>
+                        <button class="add-cart-btn"><i data-lucide="plus" size="16"></i> Add</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Best Sells Section -->
+        <section class="best-sells-section container">
+            <div class="section-title-wrapper flex-wrap">
+                <h2>Daily Best Sells</h2>
+                <ul class="section-tabs">
+                    <li><a href="#" class="active">Featured</a></li>
+                    <li><a href="#">Popular</a></li>
+                    <li><a href="#">New added</a></li>
+                </ul>
+            </div>
+
+            <div class="best-sells-layout">
+                <!-- Left Promo Banner -->
+                <div class="best-sells-banner">
+                    <div class="banner-overlay"></div>
+                    <div class="banner-content-wrapper">
+                        <h3>Bring nature<br>into your<br>home</h3>
+                        <a href="#" class="banner-btn">Shop Now <i data-lucide="arrow-right" size="14"></i></a>
+                    </div>
+                </div>
+
+                <!-- Right Slider Products -->
+                <div class="best-sells-products">
+                    <!-- Product 1 -->
+                    <div class="best-sell-product-card">
+                        <span class="card-badge bg-green">Save 15%</span>
+                        <div class="bs-img-wrapper">
+                            <img src="assets/product-sample.jpg" alt="Product">
+                        </div>
+                        <span class="product-cat">Vegetables</span>
+                        <h3 class="product-title"><a href="#">All Natural Italian-Style Chicken Breast Meat</a></h3>
+                        <div class="product-rating">
+                            <div class="rating-stars">★★★★☆</div>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="price-wrapper">
+                            <span class="price-current">$28.85</span>
+                            <span class="price-old">$32.80</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-text">Sold: 90/120</div>
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-bar" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <button class="add-to-cart-full"><i data-lucide="shopping-cart" size="16"></i> Add to cart</button>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="best-sell-product-card">
+                        <span class="card-badge bg-blue">Save 20%</span>
+                        <div class="bs-img-wrapper">
+                            <img src="assets/product-sample.jpg" alt="Product">
+                        </div>
+                        <span class="product-cat">Fruits</span>
+                        <h3 class="product-title"><a href="#">Seeds of Change Organic Quinoa, Brown & Red Rice</a></h3>
+                        <div class="product-rating">
+                            <div class="rating-stars">★★★★★</div>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="price-wrapper">
+                            <span class="price-current">$19.85</span>
+                            <span class="price-old">$24.00</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-text">Sold: 50/100</div>
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-bar" style="width: 50%;"></div>
+                            </div>
+                        </div>
+                        <button class="add-to-cart-full"><i data-lucide="shopping-cart" size="16"></i> Add to cart</button>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="best-sell-product-card">
+                        <span class="card-badge bg-orange">Best Deal</span>
+                        <div class="bs-img-wrapper">
+                            <img src="assets/product-sample.jpg" alt="Product">
+                        </div>
+                        <span class="product-cat">Seafood</span>
+                        <h3 class="product-title"><a href="#">Angus Beef Chuck Roast Bone-In Custom Cut</a></h3>
+                        <div class="product-rating">
+                            <div class="rating-stars">★★★★☆</div>
+                            <span>(4.2)</span>
+                        </div>
+                        <div class="price-wrapper">
+                            <span class="price-current">$38.85</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-text">Sold: 80/150</div>
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-bar" style="width: 53%;"></div>
+                            </div>
+                        </div>
+                        <button class="add-to-cart-full"><i data-lucide="shopping-cart" size="16"></i> Add to cart</button>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="best-sell-product-card">
+                        <span class="card-badge bg-pink">Save 10%</span>
+                        <div class="bs-img-wrapper">
+                            <img src="assets/product-sample.jpg" alt="Product">
+                        </div>
+                        <span class="product-cat">Dairies</span>
+                        <h3 class="product-title"><a href="#">Blueberry Jam Jelly Preserves Organic</a></h3>
+                        <div class="product-rating">
+                            <div class="rating-stars">★★★★☆</div>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="price-wrapper">
+                            <span class="price-current">$14.50</span>
+                            <span class="price-old">$16.00</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-text">Sold: 120/120</div>
+                            <div class="progress-bar-wrapper">
+                                <div class="progress-bar" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <button class="add-to-cart-full" disabled><i data-lucide="shopping-cart" size="16"></i> Out of Stock</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deals Of The Day Section -->
+        <section class="deals-section container">
+            <div class="section-title-wrapper flex-wrap">
+                <h2>Deals Of The Day</h2>
+                <a href="#" class="deals-all-link">All Deals <i data-lucide="chevron-right" size="14"></i></a>
+            </div>
+
+            <div class="deals-grid">
+                <!-- Deal Card 1 -->
+                <div class="deal-card deal-bg-1">
+                    <div class="countdown-wrapper">
+                        <div class="countdown-box"><span class="number">302</span><span class="label">Days</span></div>
+                        <div class="countdown-box"><span class="number">12</span><span class="label">Hours</span></div>
+                        <div class="countdown-box"><span class="number">45</span><span class="label">Mins</span></div>
+                        <div class="countdown-box"><span class="number">22</span><span class="label">Secs</span></div>
+                    </div>
+                    <div class="deal-content">
+                        <h3>Seeds of Change Organic Quinoa, Brown & Red Rice</h3>
+                        <div class="product-rating">
+                            <div class="rating-stars">★★★★☆</div>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="vendor">By <span class="vendor-name">Nest</span></div>
+                        <div class="deal-bottom">
+                            <div class="price-wrapper">
+                                <span class="price-current">$32.85</span>
+                                <span class="price-old">$38.80</span>
+                            </div>
+                            <button class="deal-add-btn"><i data-lucide="shopping-cart" size="16"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal Card 2 -->
+                <div class="deal-card deal-bg-2">
+                    <div class="countdown-wrapper">
+                        <div class="countdown-box"><span class="number">150</span><span class="label">Days</span></div>
+                        <div class="countdown-box"><span class="number">08</span><span class="label">Hours</span></div>
+                        <div class="countdown-box"><span class="number">15</span><span class="label">Mins</span></div>
+                        <div class="countdown-box"><span class="number">30</span><span class="label">Secs</span></div>
+                    </div>
+                    <div class="deal-content">
+                        <h3>All Natural Italian-Style Chicken Breast Meat</h3>
+                        <div class="product-rating">
+                            <div class="rating-stars">★★★★★</div>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="vendor">By <span class="vendor-name">Hodo</span></div>
+                        <div class="deal-bottom">
+                            <div class="price-wrapper">
+                                <span class="price-current">$24.85</span>
+                                <span class="price-old">$30.00</span>
+                            </div>
+                            <button class="deal-add-btn"><i data-lucide="shopping-cart" size="16"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal Card 3 -->
+                <div class="deal-card deal-bg-3">
+                    <div class="countdown-wrapper">
+                        <div class="countdown-box"><span class="number">85</span><span class="label">Days</span></div>
+                        <div class="countdown-box"><span class="number">23</span><span class="label">Hours</span></div>
+                        <div class="countdown-box"><span class="number">12</span><span class="label">Mins</span></div>
+                        <div class="countdown-box"><span class="number">04</span><span class="label">Secs</span></div>
+                    </div>
+                    <div class="deal-content">
+                        <h3>Angus Beef Chuck Roast Bone-In Custom Cut</h3>
+                        <div class="product-rating">
+                            <div class="rating-stars">★★★★☆</div>
+                            <span>(4.2)</span>
+                        </div>
+                        <div class="vendor">By <span class="vendor-name">Nest</span></div>
+                        <div class="deal-bottom">
+                            <div class="price-wrapper">
+                                <span class="price-current">$38.85</span>
+                                <span class="price-old">$45.00</span>
+                            </div>
+                            <button class="deal-add-btn"><i data-lucide="shopping-cart" size="16"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal Card 4 -->
+                <div class="deal-card deal-bg-4">
+                    <div class="countdown-wrapper">
+                        <div class="countdown-box"><span class="number">24</span><span class="label">Days</span></div>
+                        <div class="countdown-box"><span class="number">10</span><span class="label">Hours</span></div>
+                        <div class="countdown-box"><span class="number">00</span><span class="label">Mins</span></div>
+                        <div class="countdown-box"><span class="number">55</span><span class="label">Secs</span></div>
+                    </div>
+                    <div class="deal-content">
+                        <h3>Blueberry Jam Jelly Preserves Organic</h3>
+                        <div class="product-rating">
+                            <div class="rating-stars">★★★★★</div>
+                            <span>(4.9)</span>
+                        </div>
+                        <div class="vendor">By <span class="vendor-name">Nest</span></div>
+                        <div class="deal-bottom">
+                            <div class="price-wrapper">
+                                <span class="price-current">$15.00</span>
+                                <span class="price-old">$18.50</span>
+                            </div>
+                            <button class="deal-add-btn"><i data-lucide="shopping-cart" size="16"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Lists Section (4 Columns) -->
+        <section class="mini-lists-section container">
+            <div class="mini-lists-grid">
+                <!-- Column 1: Top Selling -->
+                <div class="mini-list-column">
+                    <h3>Top Selling</h3>
+                    <div class="column-divider"></div>
+                    <div class="mini-list-products">
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Organic Orange Juice</a></h4>
+                                <div class="rating-stars">★★★★☆</div>
+                                <span class="price">$12.50</span>
+                            </div>
+                        </div>
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Organic Whole Milk</a></h4>
+                                <div class="rating-stars">★★★★★</div>
+                                <span class="price">$8.20</span>
+                            </div>
+                        </div>
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Deluxe Granola Oats</a></h4>
+                                <div class="rating-stars">★★★★☆</div>
+                                <span class="price">$14.80</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: Trending Products -->
+                <div class="mini-list-column">
+                    <h3>Trending Products</h3>
+                    <div class="column-divider"></div>
+                    <div class="mini-list-products">
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Fresh Apple Pie</a></h4>
+                                <div class="rating-stars">★★★★★</div>
+                                <span class="price">$18.90</span>
+                            </div>
+                        </div>
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Organic Greek Yogurt</a></h4>
+                                <div class="rating-stars">★★★★☆</div>
+                                <span class="price">$6.40</span>
+                            </div>
+                        </div>
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Fresh Baby Spinach</a></h4>
+                                <div class="rating-stars">★★★★☆</div>
+                                <span class="price">$3.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 3: Recently added -->
+                <div class="mini-list-column">
+                    <h3>Recently added</h3>
+                    <div class="column-divider"></div>
+                    <div class="mini-list-products">
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Organic Honey Jar</a></h4>
+                                <div class="rating-stars">★★★★★</div>
+                                <span class="price">$15.80</span>
+                            </div>
+                        </div>
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Chocolate Chunk Cookie</a></h4>
+                                <div class="rating-stars">★★★★☆</div>
+                                <span class="price">$9.99</span>
+                            </div>
+                        </div>
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Sliced Wheat Bread</a></h4>
+                                <div class="rating-stars">★★★★☆</div>
+                                <span class="price">$4.20</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 4: Top Rated -->
+                <div class="mini-list-column">
+                    <h3>Top Rated</h3>
+                    <div class="column-divider"></div>
+                    <div class="mini-list-products">
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Premium Grape Wine</a></h4>
+                                <div class="rating-stars">★★★★★</div>
+                                <span class="price">$45.00</span>
+                            </div>
+                        </div>
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Whole Roasted Cashews</a></h4>
+                                <div class="rating-stars">★★★★★</div>
+                                <span class="price">$22.00</span>
+                            </div>
+                        </div>
+                        <div class="mini-product-card">
+                            <img src="assets/product-sample.jpg" alt="Product" class="mini-product-img">
+                            <div class="mini-product-info">
+                                <h4><a href="#">Organic Tomato Sauce</a></h4>
+                                <div class="rating-stars">★★★★★</div>
+                                <span class="price">$7.80</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Promo Banner (Bottom) -->
+        <section class="banner-newsletter-bottom container">
+            <div class="newsletter-bottom-card">
+                <div class="newsletter-card-pattern"></div>
+                <div class="newsletter-content-bottom">
+                    <h2>Stay home & get your daily<br>needs from our shop</h2>
+                    <p>Start Your Daily Shopping with <span>Nest Mart</span></p>
+                    <form class="newsletter-form-bottom" action="#" method="POST">
+                        <span class="input-icon"><i data-lucide="send" size="18"></i></span>
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="subscribe-btn">Subscribe</button>
+                    </form>
+                </div>
+                <div class="newsletter-img-container">
+                    <img src="assets/delivery-man.jpg" alt="Delivery Courier" class="delivery-courier-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Features Bar -->
+        <section class="features-bar container">
+            <div class="feature-item">
+                <div class="feature-icon"><i data-lucide="tags" size="32"></i></div>
+                <div class="feature-info">
+                    <h4>Best prices & offers</h4>
+                    <p>Orders $50 or more</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i data-lucide="truck" size="32"></i></div>
+                <div class="feature-info">
+                    <h4>Free delivery</h4>
+                    <p>24/7 amazing service</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i data-lucide="zap" size="32"></i></div>
+                <div class="feature-info">
+                    <h4>Great daily deal</h4>
+                    <p>When you sign up</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i data-lucide="package-open" size="32"></i></div>
+                <div class="feature-info">
+                    <h4>Wide assortment</h4>
+                    <p>Mega discounts</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i data-lucide="refresh-cw" size="32"></i></div>
+                <div class="feature-info">
+                    <h4>Easy returns</h4>
+                    <p>Within 30 days</p>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-top">
+            <!-- Footer Info Column -->
+            <div class="footer-column info-column">
+                <a href="#" class="logo">
+                    <svg width="36" height="36" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 65C30 85 43.43 98 60 98C76.57 98 90 85 90 65H30Z" fill="#3BB77E" opacity="0.95"/>
+                        <path d="M22 65H98" stroke="#253D4E" stroke-width="6" stroke-linecap="round"/>
+                        <circle cx="48" cy="46" r="16" fill="#FDC040"/>
+                        <circle cx="72" cy="46" r="16" fill="#FDC040"/>
+                        <circle cx="60" cy="35" r="16" fill="#FF8A00"/>
+                    </svg>
+                    <div class="logo-text">
+                        <h2 style="font-size:24px; color:var(--color-primary); margin:0;">Nest</h2>
+                    </div>
+                </a>
+                <p class="footer-desc">Awesome grocery store website template</p>
+                <ul class="contact-details">
+                    <li><i data-lucide="map-pin" size="16"></i> <strong>Address:</strong> 5171 Railway Station, USA</li>
+                    <li><i data-lucide="phone" size="16"></i> <strong>Call Us:</strong> (+91) - 540-025-1245</li>
+                    <li><i data-lucide="mail" size="16"></i> <strong>Email:</strong> sale@nestmart.com</li>
+                    <li><i data-lucide="clock" size="16"></i> <strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</li>
+                </ul>
+            </div>
+
+            <!-- Footer Columns -->
+            <div class="footer-column">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Delivery Information</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Support Center</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Account</h3>
+                <ul>
+                    <li><a href="#">Sign In</a></li>
+                    <li><a href="#">View Cart</a></li>
+                    <li><a href="#">My Wishlist</a></li>
+                    <li><a href="#">Track My Order</a></li>
+                    <li><a href="#">Help Ticket</a></li>
+                    <li><a href="#">Shipping Details</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Corporate</h3>
+                <ul>
+                    <li><a href="#">Become a Vendor</a></li>
+                    <li><a href="#">Affiliate Program</a></li>
+                    <li><a href="#">Farm Careers</a></li>
+                    <li><a href="#">Our Suppliers</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                    <li><a href="#">Promotions</a></li>
+                </ul>
+            </div>
+            <div class="footer-column app-column">
+                <h3>Install App</h3>
+                <p>From App Store or Google Play</p>
+                <div class="app-buttons">
+                    <button class="store-btn"><i data-lucide="play" size="14"></i> Google Play</button>
+                    <button class="store-btn"><i data-lucide="smartphone" size="14"></i> App Store</button>
+                </div>
+                <p class="secured-payment-text">Secured Payment Gateways</p>
+                <div class="payment-icons">
+                    <span class="pay-card">Visa</span>
+                    <span class="pay-card">Master</span>
+                    <span class="pay-card">Amex</span>
+                    <span class="pay-card">Paypal</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026, <strong>Nest</strong> - HTML Grocery Template. All rights reserved.</p>
+                <div class="footer-hotlines">
+                    <div class="hotline-mini">
+                        <i data-lucide="phone-call" size="18"></i>
+                        <div><strong>1900 - 6666</strong><span>Working 8:00 - 22:00</span></div>
+                    </div>
+                    <div class="hotline-mini">
+                        <i data-lucide="phone-call" size="18"></i>
+                        <div><strong>1900 - 8888</strong><span>24/7 Support Center</span></div>
+                    </div>
+                </div>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook" size="18"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter" size="18"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram" size="18"></i></a>
+                    <a href="#" aria-label="Youtube"><i data-lucide="youtube" size="18"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
 
     <!-- Lucide Icons CDN Script and Initialization -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
         // Initialize Lucide Icons SVG rendering
         lucide.createIcons();
-
-        // Simple interactive demo logic
-        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const emailInput = document.getElementById('email-address-input');
-            alert(`Thank you for subscribing with: ${emailInput.value}!`);
-            emailInput.value = '';
-        });
     </script>
 </body>
 </html>
